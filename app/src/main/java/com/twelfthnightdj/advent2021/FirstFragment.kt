@@ -94,6 +94,7 @@ import advent2025.Y25D03
 import advent2025.Y25D04
 import advent2025.Y25D05
 import advent2025.Y25D06
+import advent2026.Y26D01
 import java.lang.Integer.min
 import java.util.*
 import java.util.Calendar.DAY_OF_MONTH
@@ -107,9 +108,9 @@ class FirstFragment : Fragment(), AdapterView.OnItemSelectedListener {
 
     private var daySelected = 0
     private var testing = false
-    private var testingDay = 10
+    private var testingDay = 1
     private var testingYear = 5
-    private var yearSelected = 24
+    private var yearSelected = 26
 
     // This property is only valid between onCreateView and
     // onDestroyView.
@@ -156,6 +157,7 @@ class FirstFragment : Fragment(), AdapterView.OnItemSelectedListener {
                 23 -> y2023()
                 24 -> y2024()
                 25 -> y2025()
+                26 -> y2026()
                 else -> null
             }
             day?.let { runDay(it) } ?: Toast.makeText(
@@ -297,6 +299,13 @@ class FirstFragment : Fragment(), AdapterView.OnItemSelectedListener {
             else -> null
         }
 
+    private fun y2026() =
+        when (daySelected) {
+            1 -> Y26D01()
+            else -> null
+        }
+
+
     @SuppressLint("SetTextI18n")
     private fun runDay(day: AocDays) {
         day.yearId = yearSelected
@@ -331,13 +340,14 @@ class FirstFragment : Fragment(), AdapterView.OnItemSelectedListener {
 
     private fun year(pos: Int) =
         when (pos) {
-            0 -> 25
-            1 -> 24
-            2 -> 23
-            3 -> 22
-            4 -> 21
-            5 -> 18
-            6 -> 15
-            else -> 24
+            0 -> 26
+            1 -> 25
+            2 -> 24
+            3 -> 23
+            4 -> 22
+            5 -> 21
+            6 -> 18
+            7 -> 15
+            else -> 26
         }
 }

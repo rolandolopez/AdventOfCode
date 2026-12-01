@@ -5,7 +5,7 @@ import com.twelfthnightdj.advent2021.util.InputHelpers
 abstract class AocDays {
     open var dayId = 0
     var useTrialInput = false
-    open var yearId = 22
+    open var yearId = 26
     open fun setup() {}
     open fun partA(): String = ""
     open fun partB(): String = ""
