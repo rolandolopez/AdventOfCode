@@ -5,6 +5,6 @@ object InputHelpers {
         javaClass.getResource(path)?.readText()?.trim() ?: ""
 
     fun getListOfStringsFromFile(path: String): List<String> = getContentsFromFile(path).trim()
-        .split("\n")
+        .lines()
 
 }
