@@ -96,6 +96,7 @@ import advent2025.Y25D05
 import advent2025.Y25D06
 import advent2026.Y26D01
 import advent2026.Y26D02
+import advent2026.Y26D03
 import java.lang.Integer.min
 import java.util.*
 import java.util.Calendar.DAY_OF_MONTH
@@ -304,6 +305,7 @@ class FirstFragment : Fragment(), AdapterView.OnItemSelectedListener {
         when (daySelected) {
             1 -> Y26D01()
             2 -> Y26D02()
+            3 -> Y26D03()
             else -> null
         }
 
